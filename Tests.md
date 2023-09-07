@@ -35,4 +35,5 @@ To generate a test coverage report, run:
 ```bash
 npm run test:cov
 ```
+This will generate a coverage report in the coverage/ directory.
 
