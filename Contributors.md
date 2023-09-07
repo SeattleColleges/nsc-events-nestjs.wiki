@@ -2,8 +2,8 @@
 
 This section acknowledges the individuals who have contributed to the development of this project.
 
-## Core Team
 ### 100-Day Summer Project Team
+- [BC Ko](https://github.com/bcko) - Mr. Awesome
 - [John Doe](https://github.com/johndoe) - Lead Project Manager
 - [John Doe](https://github.com/johndoe) - Technical Project Manager
 - [John Doe](https://github.com/johndoe) - Product Owner
