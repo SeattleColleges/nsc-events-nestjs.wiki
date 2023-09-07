@@ -30,7 +30,7 @@ Follow these steps to set up the project on your local machine:
 
 5. **Database Setup**
     - Start your MongoDB instance
-    - Update `DATABASE_URL` in `.env`
+    - Update `MONGODB_URI` in `.env`
 
 6. **Run the Application**
     ```bash
