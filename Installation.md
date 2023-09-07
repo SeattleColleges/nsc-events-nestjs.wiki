@@ -4,8 +4,8 @@ Follow these steps to set up the project on your local machine:
 
 ## Prerequisites
 - Node.js (v18.x or higher)
-- npm (v6.x or higher)
-- MongoDB (v4.x or higher)
+- npm (vx.x or higher)
+- MongoDB (vx.x or higher)
 
 ## Steps
 
@@ -31,6 +31,8 @@ Follow these steps to set up the project on your local machine:
 5. **Database Setup**
     - Start your MongoDB instance
     - Update `MONGODB_URI` in `.env`
+    - Update `JWT_SECRET` in `.env`
+    - Update `JWT_EXPIRES` in `.env`
 
 6. **Run the Application**
     ```bash
