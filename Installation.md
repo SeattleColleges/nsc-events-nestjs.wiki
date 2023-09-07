@@ -4,8 +4,8 @@ Follow these steps to set up the project on your local machine:
 
 ## Prerequisites
 - Node.js (v18.x or higher)
-- npm (vx.x or higher)
-- MongoDB (vx.x or higher)
+- npm (v8.x or higher)
+- MongoDB (v7.x or higher)
 
 ## Steps
 
