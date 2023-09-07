@@ -1,4 +1,3 @@
-```markdown
 # Tests
 
 This section provides guidance on how to run tests for the application.
@@ -12,7 +11,7 @@ This section provides guidance on how to run tests for the application.
 
 To run unit tests, execute the following command:
 
-```bash
+```
 npm run test
 ```
 
@@ -22,7 +21,7 @@ This will run all unit tests and display the results in the terminal.
 
 To run end-to-end tests, execute the following command:
 
-```bash
+```
 npm run test:e2e
 ```
 
@@ -32,7 +31,7 @@ This will run all end-to-end tests and display the results.
 
 To generate a test coverage report, run:
 
-```bash
+```
 npm run test:cov
 ```
 This will generate a coverage report in the coverage/ directory.
