@@ -1,5 +1,9 @@
 # Introduction
 
+## Development
+* [Git Branch Naming Convention](https://github.com/SeattleColleges/belindas-closet/wiki/Development#git-branch-naming-convention)
+* [Pull Request Guidelines](https://github.com/SeattleColleges/belindas-closet/wiki/Push-Pull-Request-Guidelines)
+
 ## Purpose
 The repository hosts a NestJS application designed to manage events. It is part of a larger project aimed at providing a comprehensive solution for event management at Seattle Colleges.
 
