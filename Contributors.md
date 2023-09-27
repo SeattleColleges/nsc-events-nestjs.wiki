@@ -21,7 +21,6 @@ This section acknowledges the individuals who have contributed to the developmen
 - [Robel Hailu](https://github.com/Robel-003) - Product Owner / Developer
 - [Taylor Papke](https://github.com/taylorpapke) - Product Owner / Developer
 - [Tin Pham](https://github.com/tinpham5614) - Developer
-
 - [Ali Sharif](https://github.com/Ali-7s) - Developer
 - [Annelise Blanchard](https://github.com/Annelisebx) - Developer
 - [Courtney Hoppus](https://github.com/CoutneyHoppus) - Developer
