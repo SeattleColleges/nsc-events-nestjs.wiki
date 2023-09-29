@@ -5,7 +5,8 @@
 * [Pull Request Guidelines](https://github.com/SeattleColleges/belindas-closet/wiki/Push-Pull-Request-Guidelines)
 
 ### Git Branching Strategy
-![GitHub Flow Branching Strategy](https://github.com/SeattleColleges/nsc-events-nestjs/assets/64063020/81ad7453-9c33-4ec4-8529-6fbbce3d0c0e)
+![GitHub Flow Branching Strategy](https://github.com/SeattleColleges/nsc-events-nestjs/assets/64063020/7d0c5f68-20b2-4252-a196-8771e7380f03)
+[GitHub Flow Branching Strategy.pdf](https://github.com/SeattleColleges/nsc-events-nestjs/files/12754710/GitHub.Flow.Branching.Strategy.pdf)
 
 ## Purpose
 The repository hosts a NestJS application designed to manage events. It is part of a larger project aimed at providing a comprehensive solution for event management at Seattle Colleges.
