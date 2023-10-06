@@ -17,7 +17,7 @@ The `.env` file contains various settings that you can modify according to your 
 
 ## Database Configuration
 
-The application uses MongoDB as its database. Make sure to update the `MONGODB_URI` in the `.env` file to point to your MongoDB instance.
+The application uses MongoDB as its database. Make sure to update the `MONGODB_URI` in the `.env` file to point to your MongoDB instance for working in your local development environment. You can use a local MongoDB database or MongoDB Atlas cloud setup.
 
 ## Authentication Configuration
 
