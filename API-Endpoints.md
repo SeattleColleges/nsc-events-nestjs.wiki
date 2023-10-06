@@ -22,7 +22,7 @@ This section provides a comprehensive list of the API endpoints available in the
 
 ## Auth Controller (`/auth`)
 
-- `POST /auth/login`: Authenticate a user and return a JWT token.
+- `GET  /auth/login`: Authenticate a user and return a JWT token.
 - `POST /auth/signin`: Register a new user.
 - `POST /auth/refresh-token`: Refresh an existing JWT token. (TBD)
 - `POST /auth/logout`: Log out and invalidate the JWT token. (TBD)
