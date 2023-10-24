@@ -14,11 +14,11 @@ This section provides a comprehensive list of the API endpoints available in the
 
 > **Note**: These endpoints are currently commented out in the codebase.
 
-- `POST /user/new`: Add a new user.
-- `GET /user`: Fetch all users.
-- `GET /user/:id`: Fetch a specific user by their ID.
-- `GET /user/email/:email`: Fetch a user by their email.
-- `PUT /user/update/:id`: Update an existing user by their ID.
+- `POST /users/new`: Add a new user.
+- `GET /users`: Fetch all users.
+- `GET /users/find/:id`: Fetch a specific user by their ID.
+- `GET /users/email/:email`: Fetch a user by their email.
+- `PUT /users/update/:id`: Update an existing user by their ID.
 
 ## Auth Controller (`/auth`)
 
