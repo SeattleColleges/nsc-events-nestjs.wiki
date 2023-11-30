@@ -1,13 +1,11 @@
-# Contributors
+## Contributors
 
-This section acknowledges the individuals who have contributed to the development of this project.
+### Fall 2023 Student Contributors
 
-## Fall 2023 Student Contributors
-
-- [Brandon Dombrowsky](https://github.com/brandondombrowsky) - Lead Project Manager 
+- [Brandon Dombrowsky](https://github.com/brandondombrowsky) - Technical Program Manager 
 - [Gary Larson](https://github.com/theGaryLarson) - Lead Developer
-- [E Brink](https://github.com/brinkbrink) - Technical Program Manager / Developer
-- [Nicklas Di Pietro](https://github.com/Seiyaroo) - Technical Program Manager / Developer
+- [E Brink](https://github.com/brinkbrink) - Technical Project Manager / Developer
+- [Nicklas Di Pietro](https://github.com/Seiyaroo) - Technical Project Manager / Developer
 - [Robel Hailu](https://github.com/Robel-003) - Product Owner / Developer
 - [Taylor Papke](https://github.com/taylorpapke) - Product Owner / Developer
 - [Tin Pham](https://github.com/tinpham5614) - Developer
@@ -23,14 +21,14 @@ This section acknowledges the individuals who have contributed to the developmen
 
 ### Summer 2023 100-Day Project Team
 
-- [Brandon Dombrowsky](https://github.com/brandondombrowsky) - Lead Project Manager 
+- [Brandon Dombrowsky](https://github.com/brandondombrowsky) - Technical Program Manager 
 - [Gary Larson](https://github.com/theGaryLarson) - Lead Developer
-- [E Brink](https://github.com/brinkbrink) - Technical Program Manager / Developer
-- [Nicklas Di Pietro](https://github.com/Seiyaroo) - Technical Program Manager / Developer
+- [E Brink](https://github.com/brinkbrink) - Technical Project Manager / Developer
+- [Nicklas Di Pietro](https://github.com/Seiyaroo) - Technical Project Manager / Developer
 - [Robel Hailu](https://github.com/Robel-003) - Product Owner / Developer
 - [Taylor Papke](https://github.com/taylorpapke) - Product Owner / Developer
 - [Tin Pham](https://github.com/tinpham5614) - Developer
 
-## Special Thanks
+### Special Thanks
 
 - [BC Ko](https://github.com/bcko) - Faculty
