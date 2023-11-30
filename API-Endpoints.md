@@ -14,16 +14,17 @@ This section provides a comprehensive list of the API endpoints available in the
 
 > **Note**: These endpoints are currently commented out in the codebase.
 
-- `POST /users/new`: Add a new user.
 - `GET /users`: Fetch all users.
 - `GET /users/find/:id`: Fetch a specific user by their ID.
 - `GET /users/email/:email`: Fetch a user by their email.
-- `PUT /users/update/:id`: Update an existing user by their ID.
+- `PATCH /users/update/:id`: Update an existing user by their ID.
+- `DELETE /users/remove/:id`: Soft delete an existing user by their ID.
 
 ## Auth Controller (`/auth`)
 
-- `GET  /auth/login`: Authenticate a user and return a JWT token.
-- `POST /auth/signin`: Register a new user.
+- `POST /auth/signup`: Register a new user.
+- `POST /auth/login`: Authenticate a user and return a JWT token.
+- `POST /auth/forgot-password`: Returns a new JWT token to reset a user's password.
 - `POST /auth/refresh-token`: Refresh an existing JWT token. (TBD)
 - `POST /auth/logout`: Log out and invalidate the JWT token. (TBD)
 
