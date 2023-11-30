@@ -12,7 +12,7 @@ This section describes the database schema used in the application. The applicat
 | `createdByUser`   | ObjectId    | ID of the user who created the activity  |
 | `eventTitle`      | String      | Title of the activity                    |
 | `eventDescription`| String      | Description of the activity              |
-| `eventCategory`.  | String      | Category of the activity                 |
+| `eventCategory`   | String      | Category of the activity                 |
 | `eventDate`       | Date        | Date of the activity                     |
 | `eventStartTime`  | String      | Start time of the activity               |
 | `eventEndTime`    | String      | End time of the activity                 |
