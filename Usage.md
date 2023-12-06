@@ -17,20 +17,22 @@ Your application should now be running at `http://localhost:3000`.
 ### Activity Controller (/events)
 - **Get All Activities**: GET api/events
 - **Find Activity by ID**: GET api/events/find/:id
+- **Attend an Event**: POST api/events/attend/:id
 - **Add New Event**: POST api/events/new
 - **Update Activity by ID**: PUT api/events/update/:id
 - **Delete Activity by ID**: DELETE /events/remove/:id
 
-### User Controller (/user) [Commented Out]
-- **Add User**: POST api/user/add
-- **Get All Users**: GET api/user
-- **Get User by ID**: GET api/user/:id
-- **Get User by Email**: GET api/user/email/:email
-- **Update User**: PUT api/user/update/:id
+### User Controller (/user) 
+- **Get All Users**: GET api/users
+- **Get User by ID**: GET api/users/:id
+- **Get User by Email**: GET api/users/email/:email
+- **Update User**: PATCH api/users/update/:id
+- **Delete User**: DELETE api/users/remove/:id
 
 ## Auth Controller (/auth)
 - **Login**: POST api/auth/login
 - **Sign-up**: POST api/auth/signup
+- **Forgot Password**: POST api/auth/forgot-password
 - **Refresh Token**: POST api/auth/refresh-token (TBD)
 - **Logout**: POST api/auth/logout (TBD)
 
