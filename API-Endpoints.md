@@ -6,6 +6,7 @@ This section provides a comprehensive list of the API endpoints available in the
 
 - `GET /events`: Fetch all activities.
 - `GET /events/find/:id`: Fetch a specific activity by its ID.
+- `POST /events/attend/:id`: Attend an Event.
 - `POST /events/new`: Create a new activity.
 - `PUT /events/update/:id`: Update an existing activity by its ID.
 - `DELETE /events/remove/:id`: Delete an activity by its ID.
