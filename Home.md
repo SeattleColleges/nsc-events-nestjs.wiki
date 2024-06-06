@@ -2,7 +2,7 @@ Welcome to the nsc-events-nestjs wiki!
 
 ## Development
 This section outlines the development environment and practices.
-* [User Story & Issue Naming Conventions](https://github.com/SeattleColleges/nsc-events/wiki/User-Story-&-Issue-Naming-Conventions#user-story-naming-convention)
+* [Issue Naming Conventions](https://github.com/SeattleColleges/nsc-events/wiki/Issue-Naming-Conventions)
 * [Git Branch Naming Convention](https://github.com/SeattleColleges/nsc-events/wiki/Development#git-branch-naming-convention)
 * [Pull Request Guidelines](https://github.com/SeattleColleges/nsc-events/wiki/Push-Pull-Request-Guidelines#title)
 
